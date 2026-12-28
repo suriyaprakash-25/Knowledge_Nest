@@ -21,4 +21,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-config.bat
+
+# environment files
+.env
+.env.*
+!.env.example
